@@ -1,0 +1,28 @@
+# Martin Majer
+
+> AI/ML Engineer building production agentic AI systems for clients globally. He works on agentic AI, voice AI, RAG and MCP tool servers, with a background in probability and mathematical statistics.
+
+Martin is a Machine Learning Engineer at Blindspot AI (2022 to now), where he makes agentic AI systems reliable and scalable in production and has led small engineering teams hands-on. On the side he builds Dentilia.ai, a real-time voice receptionist for dental clinics.
+
+## Profiles
+
+- [Website](https://majer22.github.io/): about, experience, side project and education
+- [LinkedIn](https://www.linkedin.com/in/martin-majer-ab3016141/): full work history
+- [GitHub](https://github.com/majer22): code and profile README
+- [Hugging Face](https://huggingface.co/majer22): AI and ML interests
+- [X](https://x.com/mmajer22)
+
+## Experience
+
+- Machine Learning Engineer, [Blindspot AI](https://blindspot.ai) (2022 to now): an enterprise GenAI platform for 3,000+ employees (LLM gateway across 5 providers with model routing, failover, spend tracking and observability); about 18 MCP tool servers (10 in production) with permission-aware retrieval and 6 ready-made agents validated by a 30-case test suite; led a team of 4 on a RAG sales-support chatbot with cited sources for a North American telecom; ticket-intelligence automation for e-commerce (about 10k emails a day, 96% exact-match accuracy); document intelligence for a University of Cambridge commercial spin-out (OCR, NLP extraction, custom NER).
+- Data Scientist, O2 Czech Republic (2020 to 2022): ML and MLOps foundations at dataclair.ai, PPF Group's AI centre, including a feature store across PPF Telecom Group, a LightGBM model that reduced customer churn by 6%, and spatial modelling of sparse location data.
+
+## Side project
+
+- [Dentilia.ai](https://dentilia.ai/en/): a real-time voice receptionist that answers patient calls for dental clinics in Czech and Slovak.
+
+## Education
+
+- MSc in Probability and Mathematical Statistics, Comenius University
+- BSc in Mathematics, Comenius University
+- Erasmus exchange, Ghent University
